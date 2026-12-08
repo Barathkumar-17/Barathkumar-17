@@ -19,7 +19,7 @@ I'm **Barathkumar**, a computer science student and 2x hackathon winner. I work 
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Barathkumar-17&background=0d1117&ring=1f6feb&fire=1f6feb&currStreakLabel=1f6feb&currStreakNum=9dc3e6&sideNums=9dc3e6&sideLabels=9dc3e6&dates=9dc3e6&stroke=1f6feb&border=2e343b" alt="GitHub streak" width="100%">
+  <img src="./streak/streak.svg" alt="GitHub streak" width="100%">
 </p>
 
 ## Notable Builds

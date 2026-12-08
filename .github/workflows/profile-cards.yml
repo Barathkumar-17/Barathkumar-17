@@ -21,3 +21,16 @@ jobs:
           UTC_OFFSET: 5
           THEME: "github_dark"
           AUTO_PUSH: true
+      - name: Build streak card
+        env:
+          GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+        run: python3 .github/scripts/streak.py streak/streak.svg
+      - name: Commit streak card
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase origin main || true
+          git add streak/streak.svg
+          git diff --cached --quiet || git commit -m "Update streak card"
+          git push origin HEAD:main
