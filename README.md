@@ -1,4 +1,4 @@
-<img src="assets/banner2.svg" alt="Barathkumar" width="100%">
+<img src="assets/banner2.svg?v=3" alt="Barathkumar" width="100%">
 
 ## About me
 
