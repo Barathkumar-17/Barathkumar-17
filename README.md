@@ -11,11 +11,11 @@ I'm **Barathkumar**, a computer science student and 2x hackathon winner. I work 
 ## Stats
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Barathkumar-17&theme=github_dark&title_color=1f6feb&text_color=9dc3e6&bg_color=0d1117&icon_color=1f6feb" alt="Profile details" width="100%">
+  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile details" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Barathkumar-17&theme=github_dark&title_color=1f6feb&text_color=9dc3e6&bg_color=0d1117&icon_color=1f6feb" alt="Stats" width="49.9%"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Barathkumar-17&theme=github_dark&title_color=1f6feb&text_color=9dc3e6&bg_color=0d1117&chart_color=1f6feb" alt="Top languages" width="49.9%">
+  <img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="Stats" width="49.9%"><img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Top languages" width="49.9%">
 </p>
 
 <p align="center">
