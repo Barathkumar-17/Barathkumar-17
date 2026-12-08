@@ -19,9 +19,11 @@ I'm **Barathkumar**, a computer science student and 2x hackathon winner. I work 
 
 ## Numbers
 
-<img src="https://streak-stats.demolab.com?user=Barathkumar-17&background=0d1117&ring=ef4444&fire=ef4444&currStreakLabel=ef4444&sideLabels=9dc3e6&dates=9dc3e6&stroke=1f6feb&hide_border=true" alt="GitHub streak" width="100%">
+<p>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Barathkumar-17&theme=github_dark" alt="Profile details" width="100%">
+</p>
 
 <p>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Barathkumar-17&theme=github_dark" alt="Profile details" width="49%">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Barathkumar-17&theme=github_dark" alt="Top languages" width="49%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Barathkumar-17&theme=github_dark" alt="GitHub stats" width="49%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Barathkumar-17&theme=github_dark&utcOffset=5.5" alt="Commits by hour" width="49%">
 </p>
