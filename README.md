@@ -28,5 +28,5 @@ I'm **Barathkumar**, a computer science student and 2x hackathon winner. I work 
 | --- | --- | --- |
 | [**CrownZero**](https://github.com/Hexraei/CrownZero) | **1st place, Clash of Commits "The Raid" (VIT Chennai).** RL agent that plays Clash Royale from phone screen frames: CNN state extractor, behaviour cloning + PPO | Python, RL (BC + PPO) |
 | [**Recall**](https://github.com/Hexraei/recall-agentathon) | **1st place, Agent-A-Thon (CEG, Anna University).** Quiz app that remembers where a student went wrong across sessions; past quizzes decide the next one | Python |
-| [**PQWM**](https://github.com/Barathkumar-17/pqwm) | Post-quantum document sharing with per-recipient leak tracing: ML-KEM-768, ML-DSA-65, spread-spectrum watermark, 2-of-3 ledger custody | Python, Streamlit |
-| [**ResumeMatch**](https://github.com/Barathkumar-17/ResumeMatch) | Java course project. | Java |
+| [**PQWM**](https://github.com/Barathkumar-17/pqwm) | **Built for Smart India Hackathon 2026 and submitted.** Post-quantum document sharing with per-recipient leak tracing: ML-KEM-768, ML-DSA-65, spread-spectrum watermark, 2-of-3 ledger custody | Python, Streamlit |
+| [**ResumeMatch**](https://github.com/Barathkumar-17/ResumeMatch) | Rule-based resume analyzer built for a college Java project. Upload a resume, get a score out of 100 with the rule behind every point, skill gaps and jobs ranked by match | Java 17, Servlets/JSP, MySQL |
