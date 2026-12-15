@@ -4,6 +4,8 @@
 
 I'm **Barathkumar**, a computer science student and 2x hackathon winner. I work across frontend and backend, with agentic systems at the center of what I build. My approach is simple: build real projects, engineer them like products, and ship. Outside of building, I keep my problem solving sharp on LeetCode. My track record is the projects and products I've made - have a look below.
 
+**Portfolio:** [barathkumar-17.github.io/portfolio](https://barathkumar-17.github.io/portfolio/)
+
 ## Technologies
 
 <img src="https://skillicons.dev/icons?i=cpp,c,python,java,dart,fastapi,react,flutter,docker,mysql,sqlite,linux,git,ts" alt="Stack">
