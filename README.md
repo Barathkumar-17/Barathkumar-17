@@ -2,7 +2,7 @@
 
 ## About me
 
-I'm **Barathkumar**, a computer science student and 2x hackathon winner. I work across frontend and backend, with agentic systems at the center of what I build. My approach is simple: build real projects, engineer them like products, and ship. Outside of building, I keep my problem solving sharp on LeetCode. My track record is the projects and products I've made - have a look below.
+I'm **Barathkumar**, a computer science student and 2x hackathon winner. I work across frontend and backend, with agentic systems at the center of what I build. My approach is simple: build real projects, engineer them like products, and ship, whether it's my own work or open source, where I've had fixes merged in OWASP BLT's legacy2mcp and sleepytoken. Outside of building, I keep my problem solving sharp on LeetCode. My track record is the projects and products I've made - have a look below.
 
 **Portfolio:** [barathkumar-17.github.io/portfolio](https://barathkumar-17.github.io/portfolio/)
 
@@ -32,3 +32,8 @@ I'm **Barathkumar**, a computer science student and 2x hackathon winner. I work 
 | [**Recall**](https://github.com/Hexraei/recall-agentathon) | **1st place, Agent-A-Thon (CEG, Anna University).** Quiz app that remembers where a student went wrong across sessions; past quizzes decide the next one | Python |
 | [**PQWM**](https://github.com/Barathkumar-17/pqwm) | **Built for Smart India Hackathon 2026 and submitted.** Post-quantum document sharing with per-recipient leak tracing: ML-KEM-768, ML-DSA-65, spread-spectrum watermark, 2-of-3 ledger custody | Python, Streamlit |
 | [**ResumeMatch**](https://github.com/Barathkumar-17/ResumeMatch) | Rule-based resume analyzer built for a college Java project. Upload a resume, get a score out of 100 with the rule behind every point, skill gaps and jobs ranked by match | Java 17, Servlets/JSP, MySQL |
+
+## Open Source
+
+- **OWASP BLT** (legacy2mcp): added Teradata SQL dialect support, including partitioned primary-index handling. Merged.
+- [**sleepytoken**](https://github.com/erkamyaman/sleepytoken/pull/412): fixed aider chat history-date handling. Merged.
