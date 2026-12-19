@@ -2,7 +2,7 @@
 
 ## About me
 
-I'm **Barathkumar**, a computer science student and 2x hackathon winner. I work across frontend and backend, with agentic systems at the center of what I build. My approach is simple: build real projects, engineer them like products, and ship, whether it's my own work or open source, where I've had fixes merged in OWASP BLT's legacy2mcp and sleepytoken. Outside of building, I keep my problem solving sharp on LeetCode. My track record is the projects and products I've made - have a look below.
+I'm **Barathkumar**, a computer science student, 2x hackathon winner, and open source contributor. I work across frontend and backend, with agentic systems at the center of what I build. My approach is simple: build real projects, engineer them like products, and ship. Outside of building, I keep my problem solving sharp on LeetCode. My track record is the projects and products I've made - have a look below.
 
 **Portfolio:** [barathkumar-17.github.io/portfolio](https://barathkumar-17.github.io/portfolio/)
 
@@ -35,5 +35,5 @@ I'm **Barathkumar**, a computer science student and 2x hackathon winner. I work 
 
 ## Open Source
 
-- **OWASP BLT** (legacy2mcp): added Teradata SQL dialect support, including partitioned primary-index handling. Merged.
+- **OWASP legacy2mcp:** added Teradata SQL dialect support, including partitioned primary-index handling. Merged.
 - [**sleepytoken**](https://github.com/erkamyaman/sleepytoken/pull/412): fixed aider chat history-date handling. Merged.
