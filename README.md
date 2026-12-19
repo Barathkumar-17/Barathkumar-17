@@ -24,7 +24,7 @@ I'm **Barathkumar**, a computer science student, 2x hackathon winner, and open s
   <img src="./streak/streak.svg" alt="GitHub streak" width="100%">
 </p>
 
-## Notable Builds
+## Notable Work
 
 | Project | What it is | Built with |
 | --- | --- | --- |
@@ -33,7 +33,6 @@ I'm **Barathkumar**, a computer science student, 2x hackathon winner, and open s
 | [**PQWM**](https://github.com/Barathkumar-17/pqwm) | **Built for Smart India Hackathon 2026 and submitted.** Post-quantum document sharing with per-recipient leak tracing: ML-KEM-768, ML-DSA-65, spread-spectrum watermark, 2-of-3 ledger custody | Python, Streamlit |
 | [**ResumeMatch**](https://github.com/Barathkumar-17/ResumeMatch) | Rule-based resume analyzer built for a college Java project. Upload a resume, get a score out of 100 with the rule behind every point, skill gaps and jobs ranked by match | Java 17, Servlets/JSP, MySQL |
 
-## Open Source
-
-- **OWASP legacy2mcp:** added Teradata SQL dialect support, including partitioned primary-index handling. Merged.
-- [**sleepytoken**](https://github.com/erkamyaman/sleepytoken/pull/412): fixed aider chat history-date handling. Merged.
+### Open Source
+- **[OWASP legacy2mcp](https://github.com/OWASP/legacy2mcp)** — added Teradata SQL dialect support, including partitioned primary-index handling. Merged.
+- **[sleepytoken](https://github.com/erkamyaman/sleepytoken/pull/412)** — fixed aider's chat history-date handling. Merged.
