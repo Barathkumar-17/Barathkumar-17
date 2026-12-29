@@ -20,7 +20,10 @@ I'm **Barathkumar**, a computer science student, 2x hackathon winner, and open s
 | [**ResumeMatch**](https://github.com/Barathkumar-17/ResumeMatch) | Rule-based resume analyzer built for a college Java project. Upload a resume, get a score out of 100 with the rule behind every point, skill gaps and jobs ranked by match | Java 17, Servlets/JSP, MySQL |
 
 ### Open Source
-- **[OWASP legacy2mcp](https://github.com/OWASP/legacy2mcp)** — added Teradata SQL dialect support, including partitioned primary-index handling. Merged.
+
+- **[OWASP legacy2mcp](https://github.com/OWASP/legacy2mcp)** <a href="https://legacy2mcp.com/badge/Barathkumar-17/black"><img src="https://legacy2mcp.com/badge/Barathkumar-17/image.png?v=5" alt="OWASP legacy2mcp contributor" height="40" align="middle"></a> — added Teradata SQL dialect support, including partitioned primary-index handling, and a read-only HL7 v2 adapter. 6 PRs merged.
+- **[Apache Maven Surefire](https://github.com/apache/maven-surefire/pull/3684)** — fixed the run order statistics reader to skip malformed lines. Merged.
+- **[Jenkins label-linked-jobs plugin](https://github.com/jenkinsci/label-linked-jobs-plugin/pull/98)** — fixed a crash on the Linked Jobs page of a deleted agent. Merged.
 - **[sleepytoken](https://github.com/erkamyaman/sleepytoken/pull/412)** — fixed aider's chat history-date handling. Merged.
 
 ## Stats
